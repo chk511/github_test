@@ -5,3 +5,8 @@ m_list[2]="E003-VIP"
 emp_ids = tuple(m_list)
 for e in emp_ids:
     print(e)
+print("add new-version")
+print("add new-version2")
+print("add new-version2")
+print("add new-version2")
+print("add new-version2")
